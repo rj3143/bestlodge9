@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Best AC Lodge — Bhavani, Erode</title>
+  <meta name="description" content="Best AC Lodge near Sangameshwarar Temple, Bhavani — AC rooms with attached bath, hot & cold water, TV, ample parking, free Wi-Fi, catering, and thirumana hall." />
+  <meta name="theme-color" content="#0b162b" />
+  <style>
+    :root{
+      --bg:#0a1020;--panel:#0f172a;--muted:#94a3b8;--text:#e6edf5;
+      --accent:#0ea5e9;--accent2:#22c55e;--ring:rgba(255,255,255,.06)
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial;
+      background:linear-gradient(180deg,#0a1020 0%,#0b1a36 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    a{color:var(--accent);text-decoration:none}
+    .container{width:min(1200px,96%);margin:0 auto}
+
+    /* Header / Nav */
+    header{
+      position:sticky;top:0;z-index:100;
+      background:rgba(8,12,24,.75);backdrop-filter:blur(8px);
+      border-bottom:1px solid var(--ring)
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:60px;height:60px;border-radius:12px;overflow:hidden;border:2px solid var(--ring)}
+    .logo img{width:100%;height:100%;object-fit:cover}
+    nav ul{display:flex;gap:8px;list-style:none;margin:0;padding:0}
+    nav a{padding:8px 12px;border-radius:8px;color:var(--muted)}
+    nav a:hover{background:rgba(255,255,255,.04);color:var(--text)}
+
+    .lang-toggle{display:flex;background:rgba(255,255,255,.04);border:1px solid var(--ring);border-radius:999px;overflow:hidden}
+    .lang-toggle button{background:transparent;border:0;color:var(--muted);padding:8px 14px;cursor:pointer}
+    .lang-toggle button.active{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#07121f;font-weight:700}
+
+    /* Sections & cards */
+    section{padding:100px 24px}
+    h1,h2,h3{margin:0 0 10px}
+    .muted{color:var(--muted)}
+    .card{
+      background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.02));
+      border:1px solid var(--ring);border-radius:14px;padding:18px
+    }
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center}
+    .chairman{display:flex;gap:14px;align-items:flex-start}
+    .chairman img{width:130px;height:130px;border-radius:12px;border:2px solid var(--ring);object-fit:cover}
+    .message{background:rgba(255,255,255,.03);padding:14px;border-radius:12px;border-left:4px solid var(--accent)}
+
+    .gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+    .gallery img, .gallery a img{width:100%;height:140px;object-fit:cover;border-radius:12px;cursor:pointer;transition:transform .15s}
+    .gallery img:hover, .gallery a img:hover{transform:translateY(-6px)}
+
+    form{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    label{font-size:13px;color:var(--muted)}
+    input,select,textarea{padding:12px;border-radius:10px;border:1px solid var(--ring);background:#0b162b;color:var(--text);outline:none}
+    textarea{min-height:120px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#07121f;border:none;cursor:pointer}
+
+    details{background:rgba(255,255,255,.03);padding:12px;border-radius:12px;border:1px solid var(--ring)}
+    iframe{border:0;border-radius:12px}
+    footer{padding:40px 0;text-align:center;color:var(--muted);border-top:1px solid var(--ring)}
+
+    /* Responsive */
+    @media (max-width:1100px){
+      .gallery{grid-template-columns:repeat(4,1fr)}
+      .hero{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:800px){
+      .gallery{grid-template-columns:repeat(3,1fr)}
+      section{padding:80px 20px}
+      .grid-2{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr}
+    }
+    @media (max-width:560px){
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      section{padding:60px 16px}
+      form{grid-template-columns:1fr}
+    }
+
+    /* Modal */
+    #modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:80;place-items:center}
+    #modal img{max-width:92%;max-height:84%;margin:auto;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.6)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"><img src="https://i.ibb.co/2f9QRBM/12-8-2.jpg" alt="Chairman"/></div>
+        <div>
+          <div style="font-weight:700">Best AC Lodge</div>
+          <div style="font-size:13px;color:var(--muted)">Bhavani · Erode — Near Sangameshwarar Temple</div>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:12px">
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#hall">Thirumana Hall</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#policies">Policies</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-toggle" role="tablist" aria-label="Language switch" style="margin-left:12px">
+          <button id="btn-en" class="active" onclick="setLanguage('en')" aria-pressed="true">English</button>
+          <button id="btn-ta" onclick="setLanguage('ta')" aria-pressed="false">தமிழ்</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section id="home" class="hero" aria-labelledby="hero-heading">
+      <div class="card">
+        <div class="lang en">
+          <h1 id="hero-heading">Welcome to Best AC Lodge — Bhavani</h1>
+          <p class="muted">A comfortable, family-run lodge located very near the popular <strong>Sangameshwarar Temple</strong> (Kooduthurai). Ideal for pilgrims, families and business travelers.</p>
+        </div>
+
+        <div class="lang ta" style="display:none">
+          <h1>பவானியில் உள்ள பெஸ்ட் ஏ.சி. லாஜ் — வரவேற்பு</h1>
+          <p class="muted">பிரபலமான <strong>சங்கமேஸ்வரர் ஆலயம்</strong> (கூடுதுறை) அருகே அமைந்துள்ள, குடும்பம் நடத்தும் வசதியான தங்குமிடம். யாத்திரிகள், குடும்பங்கள், தொழில் பயணிகளுக்கு மிகச் சிறந்தது.</p>
+        </div>
+
+        <div class="chairman" style="margin-top:10px">
+          <img src="https://i.ibb.co/2f9QRBM/12-8-2.jpg" alt="Mr. M. Dhanashanmugamani">
+          <div>
+            <div class="lang en">
+              <h3>Message from the Chairman — Mr. M. Dhanashanmugamani</h3>
+              <div class="message">
+                <p>Dear guests, it is our promise to offer <em>safe, clean and peaceful</em> stays. All rooms include attached bathrooms, hot & cold water, and TV. Our team is available 24×7 to assist you.</p>
+                <p>May your visit to Sangameshwarar Temple be blessed and memorable. Please reach reception for any special needs.</p>
+                <p>— <strong>Mr. M. Dhanashanmugamani</strong></p>
+              </div>
+            </div>
+
+            <div class="lang ta" style="display:none">
+              <h3>தலைவரின் செய்தி — திரு. ம. தனசண்முகமணி</h3>
+              <div class="message">
+                <p>அன்பு விருந்தினர்களே, <em>பாதுகாப்பான, சுத்தமான, அமைதியான</em> தங்குமிடத்தை வழங்குவது எங்கள் உறுதி. அனைத்து அறைகளும் இணைந்த குளியலறை, சூடு/குளிர் நீர் வசதி, டிவி ஆகியவற்றுடன் வழங்கப்படுகின்றன. 24×7 சேவைக்குப் பணியாளர்கள் தயார்.</p>
+                <p>உங்கள் சங்கமேஸ்வரர் ஆலய தரிசனம் ஆசீர்வதிக்கப்பட்டதாகவும் நினைவாகவும் அமையட்டும். எந்த சிறப்பு வேண்டுகோளுக்கும் ரிசெப்ஷனை அணுகவும்.</p>
+                <p>— <strong>திரு. ம. தனசண்முகமணி</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" href="#booking">Book via WhatsApp</a>
+          <a class="btn" href="#gallery" style="background:transparent;border:1px solid var(--ring);color:var(--text)">View Gallery</a>
+        </div>
+      </div>
+
+      <aside class="card" aria-labelledby="quick-contact">
+        <h3 id="quick-contact" style="margin-top:0" class="lang en">Quick Contact</h3>
+        <h3 style="margin-top:0;display:none" class="lang ta">விரைவு தொடர்பு</h3>
+        <p class="muted"><span class="lang en">Phone</span><span class="lang ta" style="display:none">தொலைபேசி</span>: <a href="tel:+916380180986">+91 63801 80986</a></p>
+        <p class="muted"><span class="lang en">WhatsApp</span><span class="lang ta" style="display:none">வாட்ஸ்அப்</span>: <a href="https://wa.me/916380180986" target="_blank" rel="noopener">wa.me/916380180986</a></p>
+        <p class="muted"><span class="lang en">Address</span><span class="lang ta" style="display:none">முகவரி</span>:<br>
+          <strong>289, Old Bus Stand Road, Bhavani</strong>,<br> Erode District — 638 301</p>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="card">
+        <h2 class="lang en">About Best AC Lodge</h2>
+        <h2 class="lang ta" style="display:none">பெஸ்ட் ஏ.சி. லாஜ் பற்றி</h2>
+        <p class="muted lang en">Situated just minutes from the <strong>Sangameshwarar Temple</strong>, our lodge blends modern comforts with traditional Tamil hospitality. We are easily accessible from the Old Bus Stand Road and offer a calm, clean environment.</p>
+        <p class="muted lang ta" style="display:none"><strong>சங்கமேஸ்வரர் ஆலயம்</strong> அருகே சில நிமிடத் தூரத்தில் உள்ள எங்கள் லாஜ், நவீன வசதிகளையும் பாரம்பரிய தமிழ் விருந்தோம்பலையும் இணைக்கிறது. ஓல்ட் பஸ் ஸ்டாண்ட் ரோடிலிருந்து எளிதில் அணையக்கூடிய அமைதியான, சுத்தமான சூழல் வழங்கப்படுகிறது.</p>
+      </div>
+
+      <div style="height:12px"></div>
+      <div class="grid-3" aria-hidden="false">
+        <div class="card">
+          <h4 class="lang en">Location Advantage</h4>
+          <h4 class="lang ta" style="display:none">இடத்திற்கான நன்மை</h4>
+          <ul class="muted">
+            <li class="lang en">Very near Sangameshwarar Temple (Kooduthurai)</li>
+            <li class="lang ta" style="display:none">சங்கமேஸ்வரர் ஆலயம் (கூடுதுறை) மிக அருகில்</li>
+            <li class="lang en">Walkable distance from Old Bus Stand Road</li>
+            <li class="lang ta" style="display:none">ஓல்ட் பஸ் ஸ்டாண்ட் ரோடிலிருந்து நடந்து செல்லக்கூடிய தூரம்</li>
+            <li class="lang en">Convenient for pilgrims & family gatherings</li>
+            <li class="lang ta" style="display:none">யாத்திரிகள் மற்றும் குடும்ப விழாக்களுக்கு வசதியானது</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4 class="lang en">Rooms</h4>
+          <h4 class="lang ta" style="display:none">அறைகள்</h4>
+          <ul class="muted">
+            <li class="lang en">All rooms with <strong>attached bathrooms</strong></li>
+            <li class="lang ta" style="display:none">அனைத்து அறைகளிலும் <strong>இணைந்த குளியலறை</strong></li>
+            <li class="lang en"><strong>Hot & Cold water</strong> 24×7 (geysers)</li>
+            <li class="lang ta" style="display:none"><strong>சூடு & குளிர் நீர்</strong> 24×7 (கீசர்)</li>
+            <li class="lang en">LED TV and comfortable bedding</li>
+            <li class="lang ta" style="display:none">LED டிவி மற்றும் வசதியான படுக்கை</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4 class="lang en">Connectivity & Parking</h4>
+          <h4 class="lang ta" style="display:none">இணைப்பு & பார்க்கிங்</h4>
+          <ul class="muted">
+            <li class="lang en"><strong>Ample parking</strong> space on-site</li>
+            <li class="lang ta" style="display:none"><strong>விசாலமான பார்க்கிங்</strong> வசதி</li>
+            <li class="lang en"><strong>Free Wi-Fi</strong> across the property</li>
+            <li class="lang ta" style="display:none"><strong>இலவச வைஃபை</strong> முழு வளாகம்</li>
+            <li class="lang en">24×7 power backup for essentials</li>
+            <li class="lang ta" style="display:none">அத்தியாவசியங்களுக்கு 24×7 மின்காப்பு</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FACILITIES -->
+    <section id="facilities">
+      <h2 class="lang en">Facilities & Services (Detailed)</h2>
+      <h2 class="lang ta" style="display:none">வசதிகள் & சேவைகள் (விரிவாக)</h2>
+      <div style="height:12px"></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="lang en">Catering Facilities</h3>
+          <h3 class="lang ta" style="display:none">கேட்டரிங் வசதிகள்</h3>
+          <p class="muted lang en">We provide in-house and partner-vendor catering for functions, meetings and pilgrim groups. Options include South Indian vegetarian, special pooja meals, and custom menus for family events.</p>
+          <p class="muted lang ta" style="display:none">செயல்பாடுகள், கூட்டங்கள் மற்றும் யாத்திரிக் குழுக்களுக்கு உள்ளக மற்றும் துணை-விற்பனையாளர் கேட்டரிங் ஏற்பாடு செய்கிறோம். தென் இந்திய சைவம், பூஜை சிறப்பு உணவுகள், குடும்ப நிகழ்வுகளுக்கான தனிப்பயன் மெனுக்கள் உள்ளிட்டவை வழங்கப்படும்.</p>
+          <ul class="muted">
+            <li class="lang en">Buffet or banana-leaf service</li>
+            <li class="lang ta" style="display:none">பஃபெ அல்லது இலையிலே உணவு வழங்கல்</li>
+            <li class="lang en">Hygienic kitchen access & serving staff</li>
+            <li class="lang ta" style="display:none">சுத்தமான சமையலறை & பரிமாறும் பணியாளர்கள்</li>
+            <li class="lang en">Tea/coffee counters for meetings</li>
+            <li class="lang ta" style="display:none">கூட்டங்களுக்கு டீ/காபி கவுண்டர்</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="lang en">Thirumana Hall (Function Hall)</h3>
+          <h3 class="lang ta" style="display:none">திருமண மண்டபம் (நிகழ்ச்சி கூடம்)</h3>
+          <p class="muted lang en">Spacious hall suitable for engagements, upanayanam, seemantham, reception, birthday and corporate meetings. Chairs, stage setup, basic sound & lighting can be arranged.</p>
+          <p class="muted lang ta" style="display:none">நிச்சயதார்த்தம், உபநயனம், சீமந்தம், வரவேற்பு, பிறந்தநாள், நிறுவனக் கூட்டங்கள் ஆகியவற்றிற்கு ஏற்ற விசாலமான மண்டபம். நாற்காலிகள், மேடை அமைப்பு, அடிப்படை ஒலி & விளக்கு ஏற்பாடுகள் செய்யப்படும்.</p>
+          <ul class="muted">
+            <li class="lang en">Capacity: suitable for small to medium gatherings</li>
+            <li class="lang ta" style="display:none">திறன்: சிறிய-நடுத்தர கூட்டங்களுக்கு ஏற்றது</li>
+            <li class="lang en">Nearby rooms for stay & bride/groom preparation</li>
+            <li class="lang ta" style="display:none">அருகிலுள்ள அறைகள் தங்கும் வசதி & மணமகன்/மணமகள் தயார் அறைகள்</li>
+            <li class="lang en">Clean restrooms and housekeeping during events</li>
+            <li class="lang ta" style="display:none">நிகழ்வின்போது சுத்தமான கழிப்பறை & ஹவுஸ்கீப்பிங்</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="height:12px"></div>
+      <div class="grid-3">
+        <div class="card">
+          <h4 class="lang en">Room Amenities</h4>
+          <h4 class="lang ta" style="display:none">அறை வசதிகள்</h4>
+          <ul class="muted">
+            <li class="lang en">Air-conditioned rooms</li>
+            <li class="lang ta" style="display:none">ஏர்-கண்டிஷன்டு அறைகள்</li>
+            <li class="lang en">Attached bathroom with <strong>hot & cold water</strong></li>
+            <li class="lang ta" style="display:none">இணைந்த குளியலறை — <strong>சூடு/குளிர் நீர்</strong></li>
+            <li class="lang en">LED TV, fresh linens & towels</li>
+            <li class="lang ta" style="display:none">LED டிவி, சுத்தமான படுக்கைத் துணிகள் & துடைப்பான்</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4 class="lang en">Connectivity</h4>
+          <h4 class="lang ta" style="display:none">இணைப்பு</h4>
+          <ul class="muted">
+            <li class="lang en"><strong>Free Wi-Fi</strong> throughout the lodge</li>
+            <li class="lang ta" style="display:none"><strong>இலவச வைஃபை</strong> முழு லாஜ் முழுவதும்</li>
+            <li class="lang en">24×7 front desk & assistance</li>
+            <li class="lang ta" style="display:none">24×7 முன் அலுவலகம் & உதவி</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4 class="lang en">Parking & Access</h4>
+          <h4 class="lang ta" style="display:none">பார்க்கிங் & அணுகல்</h4>
+          <ul class="muted">
+            <li class="lang en"><strong>Ample on-site parking</strong> for cars and minibuses</li>
+            <li class="lang ta" style="display:none"><strong>போதிய பார்க்கிங்</strong> — கார், மினிபஸ் ஆகியவற்றுக்கு</li>
+            <li class="lang en">Easy access from Old Bus Stand Road</li>
+            <li class="lang ta" style="display:none">ஓல்ட் பஸ் ஸ்டாண்ட் ரோட்டிலிருந்து எளிதான அணுகல்</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div style="display:flex;justify-content:space-between;align-items:end">
+        <div>
+          <h2 class="lang en">Photo Gallery</h2>
+          <h2 class="lang ta" style="display:none">புகைப்படத் தொகுப்பு</h2>
+          <p class="muted lang en">Click to enlarge and view.</p>
+          <p class="muted lang ta" style="display:none">பெரிதாக்க பார்க்க படங்களை கிளிக் செய்யவும்.</p>
+        </div>
+      </div>
+
+      <div style="height:12px"></div>
+      <div class="card">
+        <div class="gallery" id="galleryGrid" aria-live="polite">
+          <!-- Grid of images (some wrapped in anchor to external iBB links) -->
+          <img src="https://i.ibb.co/zHr46hSD/1000443105.jpg" alt="Room interior" data-full="https://i.ibb.co/zHr46hSD/1000443105.jpg">
+          <img src="https://i.ibb.co/FTJnsQB/1000443114.jpg" alt="Lobby" data-full="https://i.ibb.co/FTJnsQB/1000443114.jpg">
+          <img src="https://i.ibb.co/hJQswgsM/1000443117.jpg" alt="Banquet" data-full="https://i.ibb.co/hJQswgsM/1000443117.jpg">
+          <img src="https://i.ibb.co/Vc1zhv1j/1000443120.jpg" alt="Dining" data-full="https://i.ibb.co/Vc1zhv1j/1000443120.jpg">
+          <img src="https://i.ibb.co/35hZQgWH/1000443123.jpg" alt="Exterior" data-full="https://i.ibb.co/35hZQgWH/1000443123.jpg">
+          <img src="https://i.ibb.co/v6qpWQkV/1000443126.jpg" alt="Conference" data-full="https://i.ibb.co/v6qpWQkV/1000443126.jpg">
+          <img src="https://i.ibb.co/jPhRJwFr/1000443129.jpg" alt="Corridor" data-full="https://i.ibb.co/jPhRJwFr/1000443129.jpg">
+          <img src="https://i.ibb.co/0pcmZVx7/1000443132.jpg" alt="Room view" data-full="https://i.ibb.co/0pcmZVx7/1000443132.jpg">
+          <img src="https://i.ibb.co/LXjmncsc/1000443135.jpg" alt="Garden" data-full="https://i.ibb.co/LXjmncsc/1000443135.jpg">
+          <img src="https://i.ibb.co/RGtgNT1T/1000443138.jpg" alt="Parking" data-full="https://i.ibb.co/RGtgNT1T/1000443138.jpg">
+          <img src="https://i.ibb.co/TxW49GK9/1000443141.jpg" alt="Kitchen" data-full="https://i.ibb.co/TxW49GK9/1000443141.jpg">
+          <img src="https://i.ibb.co/TB7yfbF4/1000443108.jpg" alt="Reception" data-full="https://i.ibb.co/TB7yfbF4/1000443108.jpg">
+          <img src="https://i.ibb.co/KjZyS6ck/1000443111.jpg" alt="Suite" data-full="https://i.ibb.co/KjZyS6ck/1000443111.jpg">
+          <img src="https://i.ibb.co/rRrQ6Y2V/1000443144.jpg" alt="Event hall" data-full="https://i.ibb.co/rRrQ6Y2V/1000443144.jpg">
+          <img src="https://i.ibb.co/Tqdj8g86/1000443147.jpg" alt="Exterior night" data-full="https://i.ibb.co/Tqdj8g86/1000443147.jpg">
+          <a href="https://ibb.co/Z6YMX952" target="_blank" rel="noopener"><img src="https://i.ibb.co/Gvt5pmyH/1000466651.jpg" alt="1000466651" border="0"></a>
+          <a href="https://ibb.co/pvBBm720" target="_blank" rel="noopener"><img src="https://i.ibb.co/fYzzcgM1/1000466644.jpg" alt="1000466644" border="0"></a>
+          <a href="https://ibb.co/1G6LzngB" target="_blank" rel="noopener"><img src="https://i.ibb.co/5hF6K90C/1000466638.jpg" alt="1000466638" border="0"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- THIRUMANA HALL -->
+    <section id="hall">
+      <div class="card">
+        <h2 class="lang en">Thirumana Hall & Gathering Functions</h2>
+        <h2 class="lang ta" style="display:none">திருமண மண்டபம் & மக்கள் கூடும் விழாக்கள்</h2>
+        <p class="muted lang en">Our function hall supports traditional ceremonies and modern events. From simple poojas to reception dinners, we plan logistics, seating, and catering with care.</p>
+        <p class="muted lang ta" style="display:none">எங்கள் நிகழ்ச்சி கூடம் பாரம்பரிய விழாக்களும் நவீன நிகழ்வுகளும் நடத்த ஏற்றது. பூஜைகள் முதல் வரவேற்பு விருந்துகள் வரை இருக்கை, வசதி, கேட்டரிங் அனைத்தும் கவனமாக ஏற்பாடு செய்யப்படும்.</p>
+
+        <div class="grid-3" style="margin-top:10px">
+          <div class="card">
+            <h4 class="lang en">Stage & Décor</h4>
+            <h4 class="lang ta" style="display:none">மேடை & அலங்காரம்</h4>
+            <p class="muted lang en">Basic stage, backdrop, floral themes on request.</p>
+            <p class="muted lang ta" style="display:none">அடிப்படை மேடை, பின்னணித் திரை, மலர் அலங்காரம் (கோரிக்கைக்கு).</p>
+          </div>
+
+          <div class="card">
+            <h4 class="lang en">Dining Setup</h4>
+            <h4 class="lang ta" style="display:none">உணவு ஏற்பாடு</h4>
+            <p class="muted lang en">Banana-leaf service or buffet counters with servers.</p>
+            <p class="muted lang ta" style="display:none">இலையிலே உணவு அல்லது பஃபெ கவுண்டர்கள் — பணியாளர்களுடன்.</p>
+          </div>
+
+          <div class="card">
+            <h4 class="lang en">Guest Convenience</h4>
+            <h4 class="lang ta" style="display:none">விருந்தினர் வசதி</h4>
+            <p class="muted lang en">Ample parking, clean restrooms, and nearby rooms for stay.</p>
+            <p class="muted lang ta" style="display:none">போதிய பார்க்கிங், சுத்தமான கழிப்பறைகள், அருகில் தங்கும் அறைகள்.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking">
+      <div style="display:flex;justify-content:space-between;align-items:end">
+        <div>
+          <h2 class="lang en">Booking Request</h2>
+          <h2 class="lang ta" style="display:none">முன்பதிவு விண்ணப்பம்</h2>
+          <p class="muted lang en">Fill the form and send via WhatsApp to check availability. We generally respond promptly.</p>
+          <p class="muted lang ta" style="display:none">படிவத்தை நிரப்பி வாட்ஸ்அப்பில் அனுப்பி கிடைப்பதைக் கண்டறியலாம். விரைவாக பதில் அளிக்கப்படும்.</p>
+        </div>
+      </div>
+
+      <div style="height:12px"></div>
+      <div class="card">
+        <form id="bookingForm" onsubmit="return false" aria-label="Booking form">
+          <div>
+            <label for="bname" class="lang en">Full Name</label>
+            <label for="bname" class="lang ta" style="display:none">முழுப்பெயர்</label>
+            <input id="bname" name="bname" type="text" required placeholder="Your full name">
+          </div>
+
+          <div>
+            <label for="bphone" class="lang en">Phone (WhatsApp)</label>
+            <label for="bphone" class="lang ta" style="display:none">தொலைபேசி (வாட்ஸ்அப்)</label>
+            <input id="bphone" name="bphone" type="tel" required placeholder="+91 9xxxxxxxxx">
+          </div>
+
+          <div>
+            <label for="bcheckin" class="lang en">Check-in Date</label>
+            <label for="bcheckin" class="lang ta" style="display:none">செக்-இன் தேதி</label>
+            <input id="bcheckin" name="bcheckin" type="date" required>
+          </div>
+
+          <div>
+            <label for="bcheckout" class="lang en">Check-out Date</label>
+            <label for="bcheckout" class="lang ta" style="display:none">செக்-அவுட் தேதி</label>
+            <input id="bcheckout" name="bcheckout" type="date" required>
+          </div>
+
+          <div>
+            <label for="broom" class="lang en">Room Type</label>
+            <label for="broom" class="lang ta" style="display:none">அறை வகை</label>
+            <select id="broom" name="broom">
+              <option>Standard AC Room (Attached Bath)</option>
+              <option>Deluxe AC Room (Attached Bath)</option>
+              <option>Family Suite (2 Bedrooms)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="bguests" class="lang en">Guests</label>
+            <label for="bguests" class="lang ta" style="display:none">விருந்தினர் எண்ணிக்கை</label>
+            <select id="bguests" name="bguests">
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+            </select>
+          </div>
+
+          <div class="fullwidth" style="grid-column:1/-1">
+            <label for="bnotes" class="lang en">Special Requests / Notes</label>
+            <label for="bnotes" class="lang ta" style="display:none">சிறப்பு கோரிக்கைகள் / குறிப்புகள்</label>
+            <textarea id="bnotes" name="bnotes" placeholder="Early check-in, extra bed, catering, hall booking, etc."></textarea>
+          </div>
+
+          <div class="fullwidth" style="display:flex;gap:12px;justify-content:flex-end;grid-column:1/-1">
+            <button type="button" class="btn" id="waBtn">Send via WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- POLICIES -->
+    <section id="policies">
+      <div style="display:flex;justify-content:space-between;align-items:end">
+        <div>
+          <h2 class="lang en">Policies, House Rules & Safety</h2>
+          <h2 class="lang ta" style="display:none">கொள்கைகள், வீட்டுவிதிகள் & பாதுகாப்பு</h2>
+        </div>
+      </div>
+
+      <div style="height:12px"></div>
+      <div class="grid-3">
+        <div class="card">
+          <h4 class="lang en">Check-in / Check-out</h4>
+          <h4 class="lang ta" style="display:none">செக்-இன் / செக்-அவுட்</h4>
+          <p class="muted lang en">Check-in from 12:00 PM. Check-out by 11:00 AM. Early/late subject to availability.</p>
+          <p class="muted lang ta" style="display:none">செக்-இன் மதியம் 12:00 முதல். செக்-அவுட் காலை 11:00 வரை. முன்கூட்டிய/தாமதமான நேரங்கள் கிடைக்கும் படி.</p>
+        </div>
+
+        <div class="card">
+          <h4 class="lang en">Strictly No Smoking & No Drinking</h4>
+          <h4 class="lang ta" style="display:none">கடுமையாக: புகைப்பிடித்தல் இல்லை & மதுபானம் இல்லை</h4>
+          <ul class="muted">
+            <li class="lang en">Smoking and alcohol consumption are <strong>not permitted</strong> anywhere inside the property.</li>
+            <li class="lang ta" style="display:none">லாஜ் வளாகத்தின் எந்த பகுதியிலும் <strong>புகைப்பிடித்தலும், மதுபானமும்</strong> அனுமதிக்கப்படமாட்டாது.</li>
+            <li class="lang en">Violations may lead to cancellation without refund and penalties as per policy.</li>
+            <li class="lang ta" style="display:none">விதிமுறை மீறல்கள் — பணம் திருப்பி வழங்காமல் முன்பதிவு ரத்து & அபராதம் விதிக்கப்படும்.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4 class="lang en">Cancellation & Refund</h4>
+          <h4 class="lang ta" style="display:none">ரத்து & திருப்பித்தருதல்</h4>
+          <p class="muted lang en">Free cancellation up to 48 hours before arrival; within 48 hours charges may apply. Festival days may follow special terms.</p>
+          <p class="muted lang ta" style="display:none">வருகைக்கு 48 மணி நேரத்திற்கு முன் இலவச ரத்து. 48 மணிநேரத்திற்குள் கட்டணம் விதிக்கப்படலாம். திருவிழா நாட்களில் சிறப்பு விதிகள் அமலில் இருக்கும்.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEARBY -->
+    <section id="nearby">
+      <h2 class="lang en">Very Near: Sangameshwarar Temple</h2>
+      <h2 class="lang ta" style="display:none">மிக அருகில்: சங்கமேஸ்வரர் ஆலயம்</h2>
+      <div style="height:12px"></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <p class="muted lang en">The holy confluence at Kooduthurai and the famous Sangameshwarar Temple are within quick reach. Many guests stay with us for poojas, rituals and peaceful river visits.</p>
+          <p class="muted lang ta" style="display:none">கூடுதுறையில் உள்ள புனித சங்கமம் மற்றும் பிரபலமான சங்கமேஸ்வரர் ஆலயம் எங்களிடமிருந்து மிக அருகில். பூஜைகள், சடங்குகள், நதித் தரிசனத்திற்கு பலர் எங்களிடம் தங்குகிறார்கள்.</p>
+        </div>
+
+        <div class="card">
+          <iframe title="Map — 289, Old Bus Stand Road, Bhavani, Erode 638301" src="https://www.google.com/maps?q=289%2C%20Old%20Bus%20Stand%20Road%2C%20Bhavani%2C%20Erode%20638301&output=embed" style="width:100%;height:260px"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="lang en">Contact & Location</h2>
+      <h2 class="lang ta" style="display:none">தொடர்பு & இடம்</h2>
+      <div style="height:12px"></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <p class="lang en" style="margin:0"><strong>Best AC Lodge</strong><br>289, Old Bus Stand Road, Bhavani<br>Erode District — 638 301</p>
+          <p class="lang ta" style="margin:0;display:none"><strong>பெஸ்ட் ஏ.சி. லாஜ்</strong><br>289, ஓல்ட் பஸ் ஸ்டாண்ட் ரோடு, பவானி<br>ஈரோடு மாவட்டம் — 638 301</p>
+
+          <p style="margin-top:8px" class="muted"><span class="lang en">Phone</span><span class="lang ta" style="display:none">தொலைபேசி</span>: <a href="tel:+916380180986">+91 63801 80986</a></p>
+          <p style="margin:6px 0 0" class="muted"><span class="lang en">WhatsApp</span><span class="lang ta" style="display:none">வாட்ஸ்அப்</span>: <a href="https://wa.me/916380180986" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+          <p style="margin:6px 0 0" class="muted"><span class="lang en">Email</span><span class="lang ta" style="display:none">மின்னஞ்சல்</span>: <a href="mailto:dsm@bestlodge.in">dsm@bestlodge.in</a></p>
+        </div>
+
+        <div class="card">
+          <h4 class="lang en">Directions</h4>
+          <h4 class="lang ta" style="display:none">வழிமுறைகள்</h4>
+          <p class="muted lang en">From Bhavani Old Bus Stand, head towards the temple road; our property is on Old Bus Stand Road, clearly sign-posted.</p>
+          <p class="muted lang ta" style="display:none">பவானி ஓல்ட் பஸ் ஸ்டாண்டில் இருந்து ஆலய சாலையை நோக்கி செல்லவும்; ஓல்ட் பஸ் ஸ்டாண்ட் ரோட்டிலேயே எங்கள் லாஜ் சின்னங்களுடன் காணலாம்.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Best AC Lodge — Bhavani, Erode</div>
+      <div style="font-size:13px" class="muted">All rooms with attached bath, hot & cold water, TV · Ample parking · Free Wi-Fi · Near Sangameshwarar Temple</div>
+    </footer>
+  </main>
+
+  <!-- Image Modal -->
+  <div id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <img id="modalImg" src="" alt="Preview">
+  </div>
+
+  <!-- JavaScript (all inline, corrected) -->
+  <script>
+    /* Language toggle: shows/hides elements with classes .en and .ta.
+       Saves preference to localStorage. */
+    function setLanguage(lang){
+      // hide all language blocks
+      document.querySelectorAll('.lang').forEach(el => el.style.display = 'none');
+      // show requested language
+      document.querySelectorAll('.' + lang).forEach(el => el.style.display = 'block');
+      // toggle active class on buttons
+      var btnEn = document.getElementById('btn-en');
+      var btnTa = document.getElementById('btn-ta');
+      if(btnEn) btnEn.classList.toggle('active', lang === 'en');
+      if(btnTa) btnTa.classList.toggle('active', lang === 'ta');
+      try { localStorage.setItem('site_lang', lang); } catch(e) {}
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+      // apply saved language or default 'en'
+      var saved = 'en';
+      try { saved = localStorage.getItem('site_lang') || 'en'; } catch(e) {}
+      setLanguage(saved);
+
+      // Gallery modal
+      var galleryImgs = document.querySelectorAll('#galleryGrid img');
+      var modal = document.getElementById('modal');
+      var modalImg = document.getElementById('modalImg');
+
+      galleryImgs.forEach(function(img){
+        img.addEventListener('click', function(e){
+          var src = img.dataset.full || img.src;
+          modalImg.src = src;
+          modal.style.display = 'grid';
+          modal.setAttribute('aria-hidden','false');
+        });
+      });
+
+      // close modal on click anywhere
+      modal.addEventListener('click', function(){
+        modal.style.display = 'none';
+        modalImg.src = '';
+        modal.setAttribute('aria-hidden','true');
+      });
+
+      // Prevent image anchors in gallery from immediately navigating when clicked
+      // (they open in new tab due to target="_blank" already).
+
+      // WhatsApp booking: builds a message and opens wa.me with encoded text
+      var waBtn = document.getElementById('waBtn');
+      if(waBtn){
+        waBtn.addEventListener('click', function(){
+          var name = (document.getElementById('bname') || {}).value || 'Guest';
+          var phone = (document.getElementById('bphone') || {}).value || '';
+          var cin = (document.getElementById('bcheckin') || {}).value || '';
+          var cout = (document.getElementById('bcheckout') || {}).value || '';
+          var room = (document.getElementById('broom') || {}).value || 'Standard AC Room';
+          var guests = (document.getElementById('bguests') || {}).value || '1';
+          var notes = (document.getElementById('bnotes') || {}).value || '';
+
+          // Basic validation
+          if(!name.trim() || !phone.trim() || !cin || !cout){
+            alert('Please fill Name, Phone, Check-in and Check-out fields before sending.');
+            return;
+          }
+
+          var lines = [
+            'Booking Request - Best AC Lodge (Bhavani)',
+            'Name: ' + name,
+            'Phone: ' + phone,
+            'Room: ' + room,
+            'Guests: ' + guests,
+            'Check-in: ' + cin,
+            'Check-out: ' + cout,
+            notes ? ('Notes: ' + notes) : ''
+          ].filter(Boolean).join('\n'); // <-- corrected join with newline
+
+          var waNum = '916380180986'; // lodge WhatsApp number without '+' or '00'
+          var url = 'https://wa.me/' + waNum + '?text=' + encodeURIComponent(lines);
+          window.open(url, '_blank');
+        });
+      }
+
+      // phone input: allow digits and plus only
+      var phoneInput = document.getElementById('bphone');
+      if(phoneInput){
+        phoneInput.addEventListener('input', function(e){
+          e.target.value = e.target.value.replace(/[^0-9+]/g, '');
+        });
+      }
+
+      // footer year
+      var y = document.getElementById('year');
+      if(y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
